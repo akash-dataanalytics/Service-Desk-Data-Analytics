@@ -1,0 +1,5 @@
+Team,Total_Tickets,Closed_Tickets,Backlog,Response_SLA_Pct,Resolution_SLA_Pct,Reopen_Rate_Pct,Escalation_Rate_Pct,Average_CSAT,Support_Cost,Cost_per_Closed_Ticket
+Applications,653,569,84,52.22,45.23,8.42,7.81,3.97,4131969.22,7261.81
+Infrastructure,666,591,75,48.34,46.19,6.46,9.01,3.9,4533607.11,7671.08
+Security,430,388,42,51.64,43.04,6.98,8.84,3.84,2522672.25,6501.73
+Service Desk,473,425,48,52.23,43.53,7.82,9.09,3.97,2969604.69,6987.31
